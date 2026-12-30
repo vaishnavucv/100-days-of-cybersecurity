@@ -352,8 +352,9 @@ We welcome contributions! This is a community-driven project and your input make
 ### Recommended Platforms
 - [HackTheBox](https://www.hackthebox.com/) - Real-world penetration testing labs
 - [TryHackMe](https://tryhackme.com/) - Guided cybersecurity training
-- [PicoCTF](https://picoctf.org/) - Capture The Flag competitions for beginners
+- [CyLab Security Academy](https://cylabacademy.org/) - Capture The Flag challenges for beginners (formerly picoCTF)
 - [OverTheWire](https://overthewire.org/) - Security wargames and challenges
+- [Codelivly](https://codelivly.com/practice) - Free guided labs and incident simulations for beginners
 
 ### Books Worth Reading
 - "The Web Application Hacker's Handbook" by Stuttard & Pinto
